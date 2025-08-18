@@ -8,12 +8,8 @@ import {
   Terminal,
   Maximize2,
   Minimize2,
-  Copy,
   FileText,
   Settings,
-  FolderOpen,
-  GitBranch,
-  Activity,
 } from 'lucide-react';
 
 interface TerminalFile {
@@ -28,6 +24,8 @@ interface TerminalFile {
 }
 
 export function TerminalCodeEditor() {
+  console.log('TerminalCodeEditor component rendered');
+
   const [isRunning, setIsRunning] = useState(false);
   const [currentFileIndex, setCurrentFileIndex] = useState(0);
   const [currentTypingIndex, setCurrentTypingIndex] = useState(0);

@@ -1,5 +1,6 @@
-import { TerminalCodeEditor } from './TerminalCodeEditor';
+import { IntegratedCodeEditor } from './IntegratedCodeEditor';
 
 export function CodeWritingDemo() {
-  return <TerminalCodeEditor />;
+  console.log('CodeWritingDemo component rendered');
+  return <IntegratedCodeEditor />;
 }

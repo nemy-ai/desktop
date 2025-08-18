@@ -9,7 +9,12 @@ interface LayoutProps {
 }
 
 export function Layout({ children }: LayoutProps) {
-  const { sidebarCollapsed } = useAppStore();
+  const { sidebarCollapsed, currentView } = useAppStore();
+
+  // Для демо страницы показываем только контент без сайдбара и хедера
+  if (currentView === 'demo') {
+    return <div className="h-screen">{children}</div>;
+  }
 
   return (
     <div className="flex h-screen bg-background text-foreground">
